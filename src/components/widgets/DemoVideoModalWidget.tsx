@@ -21,7 +21,7 @@ export function DemoVideoModalWidget({
   videoSrc,
   posterSrc,
   title = 'TaskFlow UI Motion Showcase',
-  subtitle = 'taskflow-showcase-v7 · 60fps interactive product walkthrough',
+  subtitle = 'taskflow-showcase-v8 · 60fps interactive product walkthrough',
   onClose,
   onTryDashboard,
 }: DemoVideoModalWidgetProps) {
@@ -155,7 +155,7 @@ export function DemoVideoModalWidget({
                     Showcase video not found
                   </p>
                   <p className="font-body text-body-sm text-light-on-primary/75 max-w-[440px]">
-                    Place <code className="font-mono text-dark-mint">taskflow-showcase-v7.mp4</code>{' '}
+                    Place <code className="font-mono text-dark-mint">taskflow-showcase-v8.mp4</code>{' '}
                     inside <code className="font-mono text-dark-mint">public/videos/</code> to play
                     the motion showcase here.
                   </p>

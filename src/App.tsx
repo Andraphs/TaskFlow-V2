@@ -99,7 +99,7 @@ export function App() {
   };
 
   const heroDashboardSrc = `${import.meta.env.BASE_URL}images/hero-dashboard-preview.png`;
-  const showcaseVideoSrc = `${import.meta.env.BASE_URL}videos/taskflow-showcase-v7.mp4`;
+  const showcaseVideoSrc = `${import.meta.env.BASE_URL}videos/taskflow-showcase-v8.mp4`;
 
   if (activeView === 'dashboard') {
     return (
